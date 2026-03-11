@@ -1,0 +1,1124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node2" apprev="18116" appversion="6.1.15">
+  <panorama id="node2" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="1" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="-5">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-153.076">
+      <start pan="-177.71" fov="62.08" projection="4" tilt="12.97"/>
+      <flyin pan="-1.55" fov="169.64" projection="9" tilt="-77.61"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-153.076" customnodeid="" info="" tags="Cong_Chinh" nodeid="node2" copyright="" altitude="-28.00" datetime="01/11/2020 2:46 SA" source="" comment="" latitude="21.02752721" longitude="105.83546930" title="Hữu Môn"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-174.563" skinid="ht_node_3D" id="Point01" tilt="-5.33" title="Sân chính" url="{node3}" target="-100.2/1.9/62.1"/>
+      <hotspot description="" pan="-183.53" skinid="ht_sound" id="Point02" tilt="14.25" title="" url="" target="_blank"/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" pan="-157.670" level="1.000" startmutedmobile="0" nodechangekeep="0" pansize="10.000" field="90.000" loop="-1" ambientlevel="0.000" id="Element01" tilt="19.340" mode="3">
+        <source url="media/GioiThieu.wav"/>
+      </sound>
+      <sound tiltsize="10.000" pan="-1.000" level="1.000" startmutedmobile="0" nodechangekeep="0" pansize="10.000" field="90.000" loop="1" ambientlevel="0.000" id="_background" tilt="-1.000" mode="0">
+        <source url="media/HoaiNiemVanMieu-DangCapNhat_44s23.mp3"/>
+      </sound>
+    </media>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node3" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-78.1517">
+      <start pan="-99.91" fov="62.08" projection="4" tilt="-0.13"/>
+      <flyin pan="-99.97" fov="62.08" projection="4" tilt="7.73"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-78.1517" customnodeid="" info="" tags="San_Chinh" nodeid="node3" copyright="" altitude="-27.00" datetime="01/11/2020 2:47 SA" source="" comment="" latitude="21.02778702" longitude="105.83558231" title="Sân chính"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-73.34" skinid="ht_node_3D" id="Point02" tilt="-1.27" distance="33.2491" title="Cửa Đạt Tài" url="{node4}" target="57.3/-4.4/62.1"/>
+      <hotspot description="" pan="-120.63" skinid="ht_node_3D" id="Point01" tilt="-1.18" distance="34.4831" title="Cửa Thành Đức" url="{node5}" target="-83.5/-0.6/62.1"/>
+      <hotspot description="" pan="79.41" skinid="ht_node_3D" id="Point03" tilt="-8.9" distance="31.1799" title="Hữu Môn" url="{node2}" target="4.8/0.0/62.1"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node4" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="-1">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="92.6456">
+      <start pan="52.42" fov="62.08" projection="4" tilt="-3.8"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="92.6456" customnodeid="" info="" tags="San_Chinh" nodeid="node4" copyright="" altitude="-17.00" datetime="01/11/2020 2:49 SA" source="" comment="" latitude="21.02808596" longitude="105.83558954" title="Cửa Đạt Tài"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="265.61" skinid="ht_node_3D" id="Point01" tilt="-0.61" distance="33.2491" title="Sân chính" url="{node3}" target="77.6/-1.8/62.1"/>
+      <hotspot description="" pan="-37.01" skinid="ht_node_3D" id="Point02" tilt="-5.19" distance="27.4276" title="Cửa Thành Đức" url="{node5}" target="-81.6/-1.5/62.1"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node5" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-61.5635">
+      <start pan="-80.41" fov="62.08" projection="4" tilt="3.24"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-61.5635" customnodeid="" info="" tags="San_Chinh" nodeid="node5" copyright="" altitude="-27.00" datetime="01/11/2020 2:50 SA" source="" comment="" latitude="21.02799037" longitude="105.83583315" title="Cửa Thành Đức"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="11.14" skinid="ht_node_3D" id="Point01" tilt="-7.56" distance="27.4276" title="Cửa Đạt Tài" url="{node4}" target="87.0/-8.8/62.1"/>
+      <hotspot description="" pan="-50.1582" skinid="ht_node" id="Point02" tilt="0" distance="31.0506" title="Sân Khuê Văn Các" url="{node6}" target="$fwd"/>
+      <hotspot description="" pan="69.4112" skinid="ht_node" id="Point03" tilt="0" distance="34.4831" title="Sân chính" url="{node3}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node6" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-59.8442">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-59.8442" customnodeid="" info="" tags="Khue_Van_Cac" nodeid="node6" copyright="" altitude="-18.00" datetime="01/11/2020 2:51 SA" source="" comment="" latitude="21.02826410" longitude="105.83577399" title="Sân Khuê Văn Các"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-199.71" skinid="ht_node_3D" id="Point01" tilt="-5.78" distance="31.0506" title="Cửa Thành Đức" url="{node5}" target="94.0/-3.1/62.1"/>
+      <hotspot description="" pan="-51.41" skinid="ht_node_3D" id="Point02" tilt="0.09" distance="40.2954" title="Cổng Súc Văn" url="{node8}" target="-147.9/2.6/62.0"/>
+      <hotspot description="" pan="-74.38" skinid="ht_info" id="Point03" tilt="6.55" title="Khuê Văn Các" url="" target=""/>
+      <hotspot description="" pan="-103.24" skinid="ht_url" id="Point04" tilt="-27.85" title="" url="" target="_blank"/>
+      <hotspot description="" pan="-265.87" skinid="ht_info" id="Point05" tilt="-9.16" title="Cửa Đại Trung" url="" target=""/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node8" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="124.967">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="124.967" customnodeid="" info="" tags="San_Bia" nodeid="node8" copyright="" altitude="-30.00" datetime="01/11/2020 2:54 SA" source="" comment="" latitude="21.02862571" longitude="105.83574861" title="Cổng Súc Văn"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-74.14" skinid="ht_node_3D" id="Point01" tilt="-2.75" distance="40.2954" title="Sân Khuê Văn Các" url="{node6}" target="$fwd"/>
+      <hotspot description="" pan="42.28" skinid="ht_node_3D" id="Point04" tilt="-4.19" distance="24.2784" title="Sân Bia Tiến Sĩ" url="{node9}" target="$fwd"/>
+      <hotspot description="" pan="-328.48" skinid="ht_node_3D" id="Point03" tilt="-8.26" distance="24.2784" title="Sân Bia Tiến Sĩ" url="{node9}" target="-107.8/-10.7/62.1"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node9" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-104.884">
+      <start pan="-46.96" fov="62.08" projection="4" tilt="1.59"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-104.884" customnodeid="" info="" tags="San_Bia" nodeid="node9" copyright="" altitude="-21.00" datetime="01/11/2020 2:57 SA" source="" comment="" latitude="21.02883730" longitude="105.83580633" title="Sân Bia Tiến Sĩ"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-129.32" skinid="ht_node_3D" id="Point02" tilt="-6.37" distance="12.7865" title="Sân bia Tiến Sĩ" url="{node11}" target="-154.5/-3.2/62.1"/>
+      <hotspot description="" pan="33.64" skinid="ht_node_3D" id="Point01" tilt="-5.67" distance="24.2784" title="Cổng Súc Văn" url="{node8}" target="$fwd"/>
+      <hotspot description="" pan="-279.02" skinid="ht_node_3D" id="Point03" tilt="-3.55" distance="63.8253" title="Sân Khuê Văn Các" url="{node6}" target=""/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node11" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-168.749">
+      <start pan="-35.85" fov="62.08" projection="4" tilt="-2.34"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-168.749" customnodeid="" info="" tags="San_Bia" nodeid="node11" copyright="" altitude="-46.00" datetime="01/11/2020 3:02 SA" source="" comment="" latitude="21.02894149" longitude="105.83585846" title="Sân bia Tiến Sĩ"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-216.837" skinid="ht_node" id="Point01" tilt="0" distance="32.3934" title="Sân Đại Bái" url="{node12}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node12" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="2" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-9.30741">
+      <start pan="-31.4" fov="57.66" projection="4" tilt="-0.82"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-9.30741" customnodeid="" info="" tags="San_Dai_Bai" nodeid="node12" copyright="" altitude="-26.00" datetime="01/11/2020 3:04 SA" source="" comment="" latitude="21.02913609" longitude="105.83609072" title="Sân Đại Bái"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="67.9126" skinid="ht_node" id="Point01" tilt="0" distance="12.3507" title="Sân Đại Bái" url="{node14}" target="$fwd"/>
+      <hotspot description="" pan="-128.402" skinid="ht_node" id="Point02" tilt="0" distance="6.67285" title="Sân Đại Bái" url="{node13}" target="$fwd"/>
+      <hotspot description="" pan="-35.836" skinid="ht_node" id="Point03" tilt="0" distance="13.4359" title="Đại Bái Đường" url="{node15}" target="$fwd"/>
+      <hotspot description="" pan="122.605" skinid="ht_node" id="Point04" tilt="0" distance="32.3934" title="Sân bia Tiến Sĩ" url="{node11}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node14" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="-2.5">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-165.628">
+      <start pan="-96.47" fov="57.66" projection="4" tilt="4.1"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-165.628" customnodeid="" info="" tags="San_Dai_Bai" nodeid="node14" copyright="" altitude="-31.00" datetime="01/11/2020 3:05 SA" source="" comment="" latitude="21.02916066" longitude="105.83597467" title="Sân Đại Bái"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-268.408" skinid="ht_node" id="Point01" tilt="0" distance="12.3507" title="Sân Đại Bái" url="{node12}" target="$fwd"/>
+      <hotspot description="" pan="-228.39" skinid="ht_node" id="Point02" tilt="0" distance="20.2963" title="Đại Bái Đường" url="{node15}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node13" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="223.902">
+      <start pan="108.09" fov="57.66" projection="4" tilt="1.77"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="223.902" customnodeid="" info="" tags="San_Dai_Bai" nodeid="node13" copyright="" altitude="-25.00" datetime="01/11/2020 3:04 SA" source="" comment="" latitude="21.02910691" longitude="105.83614690" title="Sân Đại Bái"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="284.808" skinid="ht_node" id="Point01" tilt="0" distance="6.67285" title="Sân Đại Bái" url="{node12}" target="$fwd"/>
+      <hotspot description="" pan="223.263" skinid="ht_node" id="Point02" tilt="0" distance="15.2669" title="Đại Bái Đường" url="{node15}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node16" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-214.362">
+      <start pan="104.35" fov="63.83" projection="4" tilt="-2.46"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-214.362" customnodeid="" info="" tags="Dai_Bai_Duong" nodeid="node16" copyright="" altitude="7.00" datetime="01/11/2020 3:07 SA" source="" comment="" latitude="21.02926668" longitude="105.83607628" title="Đại Bái Đường"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-322.795" skinid="ht_node" id="Point01" tilt="0" distance="7.90539" title="Đại Bái Đường" url="{node15}" target="$fwd"/>
+      <hotspot description="" pan="-291.394" skinid="ht_node" id="Point02" tilt="0" distance="12.8233" title="Đại Bái Đường" url="{node19}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node17" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-64.361">
+      <start pan="-35.67" fov="64.22" projection="4" tilt="-0.6"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-64.361" customnodeid="" info="" tags="Dai_Bai_Duong" nodeid="node17" copyright="" altitude="5.00" datetime="01/11/2020 3:07 SA" source="" comment="" latitude="21.02922161" longitude="105.83620906" title="Đại Bái Đường"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="3.84255" skinid="ht_node" id="Point01" tilt="0" distance="6.76495" title="Đại Bái Đường" url="{node15}" target="$fwd"/>
+      <hotspot description="" pan="-55.1106" skinid="ht_node" id="Point02" tilt="0" distance="7.99323" title="Đại Bái Đường" url="{node19}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node15" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="3" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="148.13" fov="63.83" projection="4" tilt="8.68"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="Dai_Bai_Duong" nodeid="node15" copyright="" altitude="-31.00" datetime="01/11/2020 3:06 SA" source="" comment="" latitude="21.02924420" longitude="105.83614854" title="Đại Bái Đường"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-111.796" skinid="ht_node" id="Point01" tilt="0" distance="6.76495" title="Đại Bái Đường" url="{node17}" target="$fwd"/>
+      <hotspot description="" pan="71.5669" skinid="ht_node" id="Point02" tilt="0" distance="7.90539" title="Đại Bái Đường" url="{node16}" target="$fwd"/>
+      <hotspot description="" pan="-42.8967" skinid="ht_node" id="Point03" tilt="0" distance="7.34032" title="Đại Bái Đường" url="{node19}" target="$fwd"/>
+      <hotspot description="" pan="153.471" skinid="ht_node" id="Point04" tilt="0" distance="13.4359" title="Sân Đại Bái" url="{node12}" target="$fwd"/>
+      <hotspot description="" pan="117.237" skinid="ht_node" id="Point05" tilt="0" distance="20.2963" title="Sân Đại Bái" url="{node14}" target="$fwd"/>
+      <hotspot description="" pan="179.361" skinid="ht_node" id="Point06" tilt="0" distance="15.2669" title="Sân Đại Bái" url="{node13}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node19" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-170.845">
+      <start pan="-153.41" fov="64.22" projection="4" tilt="-0.25"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-170.845" customnodeid="" info="" tags="Dai_Bai_Duong" nodeid="node19" copyright="" altitude="-15.00" datetime="01/11/2020 3:09 SA" source="" comment="" latitude="21.02929256" longitude="105.83619668" title="Đại Bái Đường"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-33.7417" skinid="ht_node" id="Point01" tilt="0" distance="7.34032" title="Đại Bái Đường" url="{node15}" target="$fwd"/>
+      <hotspot description="" pan="-67.8766" skinid="ht_node" id="Point02" tilt="0" distance="12.8233" title="Đại Bái Đường" url="{node16}" target="$fwd"/>
+      <hotspot description="" pan="-341.595" skinid="ht_node" id="Point03" tilt="0" distance="7.99323" title="Đại Bái Đường" url="{node17}" target="$fwd"/>
+      <hotspot description="" pan="-168.778" skinid="ht_node" id="Point04" tilt="0" distance="7.99901" title="Thượng Điện" url="{node50}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node50" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node50/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="-107.41" fov="59.79" projection="4" tilt="1.83"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="Thuong_Dien" nodeid="node50" copyright="" altitude="-65.00" datetime="01/11/2020 3:55 SA" source="" comment="" latitude="21.02936445" longitude="105.83619390" title="Thượng Điện"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-177.933" skinid="ht_node" id="Point01" tilt="0" distance="7.99901" title="Đại Bái Đường" url="{node19}" target="$fwd"/>
+      <hotspot description="" pan="-81.5646" skinid="ht_node" id="Point02" tilt="0" distance="9.15672" title="Thượng Điện" url="{node49}" target="$fwd"/>
+      <hotspot description="" pan="39.4445" skinid="ht_node" id="Point03" tilt="0" distance="7.77114" title="Thượng Điện" url="{node48}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node48" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node48/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="12.4213">
+      <start pan="85.24" fov="57.66" projection="4" tilt="3.61"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="12.4213" customnodeid="" info="" tags="Thuong_Dien" nodeid="node48" copyright="" altitude="20.00" datetime="01/11/2020 3:54 SA" source="" comment="" latitude="21.02941842" longitude="105.83614633" title="Thượng Điện"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-128.134" skinid="ht_node" id="Point01" tilt="0" distance="7.77114" title="Thượng Điện" url="{node50}" target="$fwd"/>
+      <hotspot description="" pan="-95.9878" skinid="ht_node" id="Point02" tilt="0" distance="14.7497" title="Thượng Điện" url="{node49}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node49" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node49/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="77.52" fov="59.79" projection="4" tilt="5.11"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="Thuong_Dien" nodeid="node49" copyright="" altitude="-45.00" datetime="01/11/2020 3:55 SA" source="" comment="" latitude="21.02937653" longitude="105.83628117" title="Thượng Điện"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="98.4354" skinid="ht_node" id="Point01" tilt="0" distance="9.15672" title="Thượng Điện" url="{node50}" target="$fwd"/>
+      <hotspot description="" pan="-108.72" skinid="ht_node" id="Point02" tilt="0" distance="4.90946" title="Thượng Điện" url="{node20}" target="$fwd"/>
+      <hotspot description="" pan="71.5909" skinid="ht_node" id="Point03" tilt="0" distance="14.7497" title="Thượng Điện" url="{node48}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node20" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-123.285">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-123.285" customnodeid="" info="" tags="Thuong_Dien" nodeid="node20" copyright="" altitude="-53.00" datetime="01/11/2020 3:17 SA" source="" comment="" latitude="21.02936236" longitude="105.83632597" title="Thượng Điện"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-52.0047" skinid="ht_node" id="Point01" tilt="0" distance="4.90946" title="Thượng Điện" url="{node49}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node21" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="147.972">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="147.972" customnodeid="" info="" tags="Cua_Thai_Hoc" nodeid="node21" copyright="" altitude="-33.00" datetime="01/11/2020 3:24 SA" source="" comment="" latitude="21.02947825" longitude="105.83624313" title="Cửa Thái Học"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-239.98" skinid="ht_info" id="Point01" tilt="6.84" title="Cửa Thái Học" url="" target="_blank"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node22" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="-17.6677">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="-17.6677" customnodeid="" info="" tags="VanMieu" nodeid="node22" copyright="" altitude="-43.00" datetime="01/11/2020 3:25 SA" source="" comment="" latitude="21.02967272" longitude="105.83631721" title="Sân Đền Khải Thánh"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node23" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node23" copyright="" altitude="-45.00" datetime="01/11/2020 3:25 SA" source="" comment="" latitude="21.02976832" longitude="105.83623423" title="IMG_20201101_102520_00_410.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node24" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node24" copyright="" altitude="-39.00" datetime="01/11/2020 3:26 SA" source="" comment="" latitude="21.03000212" longitude="105.83625584" title="IMG_20201101_102634_00_411.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-144.508" skinid="ht_node" id="Point01" tilt="0" distance="21.9453" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+      <hotspot description="" pan="122.195" skinid="ht_node" id="Point02" tilt="0" distance="17.7642" title="IMG_20201101_102841_00_412.insp" url="{node25}" target="$fwd"/>
+      <hotspot description="" pan="91.1136" skinid="ht_node" id="Point03" tilt="0" distance="12.1289" title="IMG_20201101_104435_00_429.insp" url="{node42}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node25" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node25" copyright="" altitude="-35.00" datetime="01/11/2020 3:28 SA" source="" comment="" latitude="21.029917" longitude="105.836111" title="IMG_20201101_102841_00_412.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-57.8046" skinid="ht_node" id="Point01" tilt="0" distance="17.7642" title="IMG_20201101_102634_00_411.insp" url="{node24}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node26" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node26/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node26" copyright="" altitude="-47.00" datetime="01/11/2020 3:30 SA" source="" comment="" latitude="21.02984143" longitude="105.83637860" title="IMG_20201101_103059_00_413.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-36.9967" skinid="ht_node" id="Point01" tilt="0" distance="6.62294" title="IMG_20201101_104345_00_428.insp" url="{node41}" target="$fwd"/>
+      <hotspot description="" pan="6.84549" skinid="ht_node" id="Point02" tilt="0" distance="7.00966" title="IMG_20201101_103106_00_414.insp" url="{node27}" target="$fwd"/>
+      <hotspot description="" pan="80.8362" skinid="ht_node" id="Point03" tilt="0" distance="8.74159" title="IMG_20201101_103130_00_415.insp" url="{node28}" target="$fwd"/>
+      <hotspot description="" pan="-100.127" skinid="ht_node" id="Point04" tilt="0" distance="3.95894" title="IMG_20201101_103138_00_416.insp" url="{node29}" target="$fwd"/>
+      <hotspot description="" pan="-19.0915" skinid="ht_node" id="Point05" tilt="0" distance="3.83006" title="IMG_20201101_103158_00_417.insp" url="{node30}" target="$fwd"/>
+      <hotspot description="" pan="22.6798" skinid="ht_node" id="Point06" tilt="0" distance="10.1075" title="IMG_20201101_103227_00_418.insp" url="{node31}" target="$fwd"/>
+      <hotspot description="" pan="32.6395" skinid="ht_node" id="Point07" tilt="0" distance="14.7114" title="IMG_20201101_103411_00_419.insp" url="{node32}" target="$fwd"/>
+      <hotspot description="" pan="50.905" skinid="ht_node" id="Point08" tilt="0" distance="14.348" title="IMG_20201101_103456_00_420.insp" url="{node33}" target="$fwd"/>
+      <hotspot description="" pan="-77.906" skinid="ht_node" id="Point09" tilt="0" distance="7.97145" title="IMG_20201101_103627_00_421.insp" url="{node34}" target="$fwd"/>
+      <hotspot description="" pan="-89.2569" skinid="ht_node" id="Point11" tilt="0" distance="10.7181" title="IMG_20201101_103716_00_423.insp" url="{node36}" target="$fwd"/>
+      <hotspot description="" pan="-64.9473" skinid="ht_node" id="Point12" tilt="0" distance="14.1353" title="IMG_20201101_103827_00_424.insp" url="{node37}" target="$fwd"/>
+      <hotspot description="" pan="-49.4633" skinid="ht_node" id="Point13" tilt="0" distance="12.6364" title="IMG_20201101_104049_00_425.insp" url="{node38}" target="$fwd"/>
+      <hotspot description="" pan="35.4915" skinid="ht_node" id="Point14" tilt="0" distance="21.9453" title="IMG_20201101_102634_00_411.insp" url="{node24}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node27" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node27/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node27" copyright="" altitude="-47.00" datetime="01/11/2020 3:31 SA" source="" comment="" latitude="21.02990402" longitude="105.83637055" title="IMG_20201101_103106_00_414.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-173.155" skinid="ht_node" id="Point01" tilt="0" distance="7.00966" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node28" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node28/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node28" copyright="" altitude="-47.00" datetime="01/11/2020 3:31 SA" source="" comment="" latitude="21.02985395" longitude="105.83629545" title="IMG_20201101_103130_00_415.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-99.1638" skinid="ht_node" id="Point01" tilt="0" distance="8.74159" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node29" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node29/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node29" copyright="" altitude="-47.00" datetime="01/11/2020 3:31 SA" source="" comment="" latitude="21.02983517" longitude="105.83641615" title="IMG_20201101_103138_00_416.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="79.8733" skinid="ht_node" id="Point01" tilt="0" distance="3.95894" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node30" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node30/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node30" copyright="" altitude="-47.00" datetime="01/11/2020 3:31 SA" source="" comment="" latitude="21.02987398" longitude="105.83639067" title="IMG_20201101_103158_00_417.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="160.908" skinid="ht_node" id="Point01" tilt="0" distance="3.83006" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node31" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node31/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node31" copyright="" altitude="-47.00" datetime="01/11/2020 3:32 SA" source="" comment="" latitude="21.02992530" longitude="105.83634105" title="IMG_20201101_103227_00_418.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-157.32" skinid="ht_node" id="Point01" tilt="0" distance="10.1075" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node32" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node32/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node32" copyright="" altitude="-47.00" datetime="01/11/2020 3:34 SA" source="" comment="" latitude="21.02995284" longitude="105.83630215" title="IMG_20201101_103411_00_419.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-147.36" skinid="ht_node" id="Point01" tilt="0" distance="14.7114" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node33" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node33/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node33" copyright="" altitude="-47.00" datetime="01/11/2020 3:34 SA" source="" comment="" latitude="21.02992280" longitude="105.83627131" title="IMG_20201101_103456_00_420.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-129.095" skinid="ht_node" id="Point01" tilt="0" distance="14.348" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node34" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node34/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node34" copyright="" altitude="-47.00" datetime="01/11/2020 3:36 SA" source="" comment="" latitude="21.02985645" longitude="105.83645370" title="IMG_20201101_103627_00_421.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="102.094" skinid="ht_node" id="Point01" tilt="0" distance="7.97145" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node36" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node36/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node36" copyright="" altitude="-47.00" datetime="01/11/2020 3:37 SA" source="" comment="" latitude="21.02984268" longitude="105.83648186" title="IMG_20201101_103716_00_423.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="90.743" skinid="ht_node" id="Point01" tilt="0" distance="10.7181" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node37" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node37/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node37" copyright="" altitude="-47.00" datetime="01/11/2020 3:38 SA" source="" comment="" latitude="21.02989526" longitude="105.83650198" title="IMG_20201101_103827_00_424.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="115.053" skinid="ht_node" id="Point01" tilt="0" distance="14.1353" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node38" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node38/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node38" copyright="" altitude="-47.00" datetime="01/11/2020 3:40 SA" source="" comment="" latitude="21.02991529" longitude="105.83647113" title="IMG_20201101_104049_00_425.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="130.537" skinid="ht_node" id="Point01" tilt="0" distance="12.6364" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node39" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node39/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node39" copyright="" altitude="-26.00" datetime="01/11/2020 3:42 SA" source="" comment="" latitude="21.030167" longitude="105.836389" title="IMG_20201101_104252_00_426.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-118.609" skinid="ht_node" id="Point01" tilt="0" distance="6.50223" title="IMG_20201101_105015_00_432.insp" url="{node45}" target="$fwd"/>
+      <hotspot description="" pan="90" skinid="ht_node" id="Point02" tilt="0" title="IMG_20201101_104321_00_427.insp" url="{node40}" target="$fwd"/>
+      <hotspot description="" pan="78.2442" skinid="ht_node" id="Point03" tilt="0" distance="14.7357" title="IMG_20201101_105118_00_433.insp" url="{node46}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node40" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node40/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node40" copyright="" altitude="-23.00" datetime="01/11/2020 3:43 SA" source="" comment="" latitude="21.030167" longitude="105.836389" title="IMG_20201101_104321_00_427.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="90" skinid="ht_node" id="Point01" tilt="0" title="IMG_20201101_104252_00_426.insp" url="{node39}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node41" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node41/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node41" copyright="" altitude="-45.00" datetime="01/11/2020 3:43 SA" source="" comment="" latitude="21.029889" longitude="105.836417" title="IMG_20201101_104345_00_428.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="143.003" skinid="ht_node" id="Point02" tilt="0" distance="6.62294" title="IMG_20201101_103059_00_413.insp" url="{node26}" target="$fwd"/>
+      <hotspot description="" pan="-86.2334" skinid="ht_node" id="Point03" tilt="0" distance="18.3823" title="IMG_20201101_104900_00_431.insp" url="{node44}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node42" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node42/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node42" copyright="" altitude="-24.00" datetime="01/11/2020 3:44 SA" source="" comment="" latitude="21.030000" longitude="105.836139" title="IMG_20201101_104435_00_429.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-88.8863" skinid="ht_node" id="Point01" tilt="0" distance="12.1289" title="IMG_20201101_102634_00_411.insp" url="{node24}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node43" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node43/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node43" copyright="" altitude="6.00" datetime="01/11/2020 3:48 SA" source="" comment="" latitude="21.030028" longitude="105.836667" title="IMG_20201101_104825_00_430.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="151.911" skinid="ht_node" id="Point01" tilt="0" distance="16.1509" title="IMG_20201101_104900_00_431.insp" url="{node44}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node44" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node44/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node44" copyright="" altitude="-31.00" datetime="01/11/2020 3:49 SA" source="" comment="" latitude="21.02989986" longitude="105.83659373" title="IMG_20201101_104900_00_431.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="93.7666" skinid="ht_node" id="Point01" tilt="0" distance="18.3823" title="IMG_20201101_104345_00_428.insp" url="{node41}" target="$fwd"/>
+      <hotspot description="" pan="-28.0893" skinid="ht_node" id="Point02" tilt="0" distance="16.1509" title="IMG_20201101_104825_00_430.insp" url="{node43}" target="$fwd"/>
+      <hotspot description="" pan="30.3026" skinid="ht_node" id="Point03" tilt="0" distance="30.7992" title="IMG_20201101_105015_00_432.insp" url="{node45}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node45" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node45/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node45" copyright="" altitude="-62.00" datetime="01/11/2020 3:50 SA" source="" comment="" latitude="21.030139" longitude="105.836444" title="IMG_20201101_105015_00_432.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-149.697" skinid="ht_node" id="Point01" tilt="0" distance="30.7992" title="IMG_20201101_104900_00_431.insp" url="{node44}" target="$fwd"/>
+      <hotspot description="" pan="61.391" skinid="ht_node" id="Point02" tilt="0" distance="6.50223" title="IMG_20201101_104252_00_426.insp" url="{node39}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <panorama id="node46" hideabout="1">
+    <input overlap="1" height="960" width="960" levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" leveltileurl="tiles/node46/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0">
+      <level height="960" predecode="0" width="960" preload="0"/>
+      <level height="480" predecode="1" width="480" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="100" projection="4" tilt="0"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fov="120" fovstereographic="270" tilt="90" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="VanMieu" nodeid="node46" copyright="" altitude="-36.00" datetime="01/11/2020 3:51 SA" source="" comment="" latitude="21.030194" longitude="105.836250" title="IMG_20201101_105118_00_433.insp"/>
+    <hotspots wordwrap="1" height="20" width="180">
+      <label textalpha="1" enabled="1" borderradius="1" wordwrap="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" width="180" border="1" textcolor="0x000000" bordercolor="0x000000" background="1" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-101.756" skinid="ht_node" id="Point01" tilt="0" distance="14.7357" title="IMG_20201101_104252_00_426.insp" url="{node39}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" enabled="1" zoomafteroutfov="20" zoomafterinfov="90" zoomout="0" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" zoomin="0" zoomfov="20" type="crossdissolve" blendtime="1"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedwheel="0" sensitivity="8" contextfullscreen="1" simulatemass="1" invertcontrol="1" lockedmouse="0" contextvr="1" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" hideabout="1" invertwheel="0" rubberband="0" dblclickfullscreen="0" contextprojections="0"/>
+  </panorama>
+  <masternode>
+    <userdata description="" author="" heading="0" customnodeid="" info="" tags="" nodeid="master" copyright="" datetime="" source="" comment="" latitude="" longitude="" title=""/>
+  </masternode>
+  <map mapprovider="openstreetmap" mapstyle="streets" mapmaxzoom="18" id="Map01" title="" type="web" mapurltemplate="http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"/>
+  <map mapprovider="custom" mapstyle="outdoors" mapmaxzoom="18" id="Map02" title="" type="web" mapurltemplate="http://mt0.google.com/vt/lyrs=s&amp;hl=vi&amp;x={x}&amp;y={y}&amp;z={z}"/>
+  <map mapprovider="custom" mapstyle="streets" mapmaxzoom="18" id="Map03" title="" type="web" mapurltemplate="https://{s}.dothanhlong.org/basemap/hanhchinh/zxy/t6/VBD/{z}/{x}/{y}.png"/>
+</tour>
